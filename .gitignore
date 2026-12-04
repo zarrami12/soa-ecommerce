@@ -1,0 +1,10 @@
+﻿.env
+*.local
+services_mvc/config/db.local.php
+/vendor/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
